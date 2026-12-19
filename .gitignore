@@ -5,3 +5,7 @@ scene_*.npz
 report_draft.md
 DEMO.md
 .DS_Store
+make_pdf.py
+Team27_*.pdf
+fig_*.png
+_report_tmp.html
