@@ -1,0 +1,193 @@
+{
+ "word": {
+  "true": 14,
+  "found": 13,
+  "correct": 12,
+  "missed": 2,
+  "false": 1,
+  "recall": 0.857,
+  "precision": 0.923,
+  "latency_avg_s": 0.515,
+  "missed_list": [
+   [
+    131.344,
+    "go"
+   ],
+   [
+    253.142,
+    "off"
+   ]
+  ],
+  "false_list": [
+   [
+    253.39,
+    "stop"
+   ]
+  ]
+ },
+ "gesture": {
+  "true": 26,
+  "found": 33,
+  "correct": 23,
+  "missed": 3,
+  "false": 10,
+  "recall": 0.885,
+  "precision": 0.697,
+  "latency_avg_s": 0.507,
+  "missed_list": [
+   [
+    114.234,
+    "knock"
+   ],
+   [
+    236.502,
+    "knock"
+   ],
+   [
+    286.894,
+    "knock"
+   ]
+  ],
+  "false_list": [
+   [
+    15.6,
+    "wave"
+   ],
+   [
+    59.6,
+    "shake"
+   ],
+   [
+    68.0,
+    "wave"
+   ],
+   [
+    91.4,
+    "shake"
+   ],
+   [
+    130.2,
+    "wave"
+   ],
+   [
+    140.2,
+    "wave"
+   ],
+   [
+    153.4,
+    "wave"
+   ],
+   [
+    163.2,
+    "circle"
+   ],
+   [
+    167.2,
+    "circle"
+   ],
+   [
+    202.8,
+    "wave"
+   ]
+  ]
+ },
+ "actions": {
+  "true": 39,
+  "taken": 38,
+  "correct": 32,
+  "missed": 7,
+  "false": 6,
+  "recall": 0.821,
+  "precision": 0.842,
+  "latency_avg_s": 0.504,
+  "per_action": {
+   "cancel": {
+    "true": 5,
+    "correct": 5,
+    "false": 0
+   },
+   "dnd": {
+    "true": 3,
+    "correct": 3,
+    "false": 0
+   },
+   "message": {
+    "true": 3,
+    "correct": 2,
+    "false": 0
+   },
+   "ring": {
+    "true": 5,
+    "correct": 2,
+    "false": 0
+   },
+   "urgent": {
+    "true": 4,
+    "correct": 4,
+    "false": 0
+   },
+   "visitor": {
+    "true": 19,
+    "correct": 16,
+    "false": 6
+   }
+  },
+  "missed_list": [
+   [
+    114.234,
+    "visitor"
+   ],
+   [
+    118.119,
+    "message"
+   ],
+   [
+    131.344,
+    "ring"
+   ],
+   [
+    236.502,
+    "visitor"
+   ],
+   [
+    240.031,
+    "ring"
+   ],
+   [
+    286.894,
+    "visitor"
+   ],
+   [
+    290.347,
+    "ring"
+   ]
+  ],
+  "false_list": [
+   [
+    15.6,
+    "visitor"
+   ],
+   [
+    68.0,
+    "visitor"
+   ],
+   [
+    130.2,
+    "visitor"
+   ],
+   [
+    140.2,
+    "visitor"
+   ],
+   [
+    153.4,
+    "visitor"
+   ],
+   [
+    202.8,
+    "visitor"
+   ]
+  ]
+ },
+ "false_wakes_per_hour": 72.0
+}

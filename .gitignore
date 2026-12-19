@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+scene_*.npz
+*.log
+report_draft.md
+DEMO.md
+.DS_Store
