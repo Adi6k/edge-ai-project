@@ -31,7 +31,3 @@ Members: Siddharth Chandrashekar, Adithya Mahadev, Bahuleya Mahesh, Praharsh Gau
 - `play_scene.py`: each tick is sent in 64-byte pieces (`SEND_CHUNK`); the board lost bytes otherwise.
 - `hub/reply.py`: the template reply also says the visitor count.
 - The hub runs on port 8010 here (port 8000 was already in use on our laptop).
-
-## AI assistance
-Parts of this work were done with Claude (an AI assistant): the five quantiser functions (marked in the notebook),
-the board scripts and runs, and the first draft of the report. The LLM log and the details are in the report.
